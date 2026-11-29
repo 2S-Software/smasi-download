@@ -156,16 +156,16 @@
     </supports>
 
     <releases>
-        <release version="8.5.2" date="2026-11-07">
+        <release version="8.6.0" date="2026-11-29">
             <description>
                 <ul>
-                    <li>Free and unrestricted Linux version available (DEB, FlatPak)</li>
-                    <li>Duplicate collection</li>
-                    <li>You can also change the folder of a collection via its properties</li>
+                    <li>Merging different collection versions during sync</li>
+                    <li>For templates with the “Allow only input” behavior, automatically apply layout adjustments to entries</li>
+                    <li>New advanced setting for mobile devices: Open websites directly in the browser</li>
                     <li>Various improvements and corrections</li>
-                    <li xml:lang="de">Kostenlose und uneingeschränkte Linux Version erhältlich (DEB, FlatPak)</li>
-                    <li xml:lang="de">Sammlungen duplizieren</li>
-                    <li xml:lang="de">Ordner einer Sammlung kann auch über die Eigenschaften geändert werden</li>
+                    <li xml:lang="de">Zusammenführen verschiedener Versionen bei Synchronisation</li>
+                    <li xml:lang="de">Bei Vorlagen mit dem Verhalten "Nur Eingaben zulassen" Layoutanpassungen automatisch auf Einträge übertragen</li>
+                    <li xml:lang="de">Neue erweiterte Einstellung für Mobiles: Websiten direkt im Browser öffnen</li>
                     <li xml:lang="de">Diverse Detailverbesserungen und Korrekturen</li>
                 </ul>
             </description>
