@@ -156,16 +156,18 @@
     </supports>
 
     <releases>
-        <release version="8.6.0" date="2026-11-29">
+        <release version="8.7.0" date="2026-12-13">
             <description>
                 <ul>
-                    <li>Merging different collection versions during sync</li>
-                    <li>For templates with the “Allow only input” behavior, automatically apply layout adjustments to entries</li>
-                    <li>New advanced setting for mobile devices: Open websites directly in the browser</li>
+                    <li>Organizing multiple Attachments in a List</li>
+                    <li>Move items from one list to another using drag-and-drop</li>
+                    <li>The desktop and Android versions support links to local files</li>
+                    <li>Text input with helper functions such as inserting special characters and removing extra spaces</li>
                     <li>Various improvements and corrections</li>
-                    <li xml:lang="de">Zusammenführen verschiedener Versionen bei Synchronisation</li>
-                    <li xml:lang="de">Bei Vorlagen mit dem Verhalten "Nur Eingaben zulassen" Layoutanpassungen automatisch auf Einträge übertragen</li>
-                    <li xml:lang="de">Neue erweiterte Einstellung für Mobiles: Websiten direkt im Browser öffnen</li>
+                    <li xml:lang="de">Mehrere Anhänge in einer Liste führen</li>
+                    <li xml:lang="de">Punkte aus Aufzählungen in andere Listen mittels Drag &amp; Drop verschieben</li>
+                    <li xml:lang="de">Desktop- und Android-Version unterstützt Links auf lokale Dateien</li>
+                    <li xml:lang="de">Texteingabe mit Hilfsfunktionen wie Sonderzeichen einfügen und überzählige Leerzeichen entfernen</li>
                     <li xml:lang="de">Diverse Detailverbesserungen und Korrekturen</li>
                 </ul>
             </description>
